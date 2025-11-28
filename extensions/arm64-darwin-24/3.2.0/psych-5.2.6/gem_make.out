@@ -1,0 +1,31 @@
+current directory: /Users/sean/Development/cowboy_cars_bot/gems/psych-5.2.6/ext/psych
+/Users/sean/.rbenv/versions/3.2.0/bin/ruby -I /Users/sean/.rbenv/versions/3.2.0/lib/ruby/3.2.0 extconf.rb
+checking for yaml.h... yes
+checking for yaml_get_version() in -lyaml... yes
+creating Makefile
+
+current directory: /Users/sean/Development/cowboy_cars_bot/gems/psych-5.2.6/ext/psych
+make DESTDIR\= sitearchdir\=./.gem.20251128-58150-8mpkp3 sitelibdir\=./.gem.20251128-58150-8mpkp3 clean
+cd libyaml && /Library/Developer/CommandLineTools/usr/bin/make clean
+/bin/sh: line 0: cd: libyaml: No such file or directory
+make: [clean-so] Error 1 (ignored)
+
+current directory: /Users/sean/Development/cowboy_cars_bot/gems/psych-5.2.6/ext/psych
+make DESTDIR\= sitearchdir\=./.gem.20251128-58150-8mpkp3 sitelibdir\=./.gem.20251128-58150-8mpkp3
+compiling psych.c
+compiling psych_emitter.c
+compiling psych_parser.c
+compiling psych_to_ruby.c
+compiling psych_yaml_tree.c
+linking shared-object psych.bundle
+ld: warning: ignoring duplicate libraries: '-lruby.3.2', '-lyaml'
+
+current directory: /Users/sean/Development/cowboy_cars_bot/gems/psych-5.2.6/ext/psych
+make DESTDIR\= sitearchdir\=./.gem.20251128-58150-8mpkp3 sitelibdir\=./.gem.20251128-58150-8mpkp3 install
+/usr/bin/install -c -m 0755 psych.bundle ./.gem.20251128-58150-8mpkp3
+
+current directory: /Users/sean/Development/cowboy_cars_bot/gems/psych-5.2.6/ext/psych
+make DESTDIR\= sitearchdir\=./.gem.20251128-58150-8mpkp3 sitelibdir\=./.gem.20251128-58150-8mpkp3 clean
+cd libyaml && /Library/Developer/CommandLineTools/usr/bin/make clean
+/bin/sh: line 0: cd: libyaml: No such file or directory
+make: [clean-so] Error 1 (ignored)

@@ -1,0 +1,20 @@
+current directory: /Users/sean/Development/cowboy_cars_bot/gems/stringio-3.1.8/ext/stringio
+/Users/sean/.rbenv/versions/3.2.0/bin/ruby -I /Users/sean/.rbenv/versions/3.2.0/lib/ruby/3.2.0 extconf.rb
+checking for rb_io_mode_t in ruby/io.h... no
+creating Makefile
+
+current directory: /Users/sean/Development/cowboy_cars_bot/gems/stringio-3.1.8/ext/stringio
+make DESTDIR\= sitearchdir\=./.gem.20251128-58150-wix372 sitelibdir\=./.gem.20251128-58150-wix372 clean
+
+current directory: /Users/sean/Development/cowboy_cars_bot/gems/stringio-3.1.8/ext/stringio
+make DESTDIR\= sitearchdir\=./.gem.20251128-58150-wix372 sitelibdir\=./.gem.20251128-58150-wix372
+compiling stringio.c
+linking shared-object stringio.bundle
+ld: warning: ignoring duplicate libraries: '-lruby.3.2'
+
+current directory: /Users/sean/Development/cowboy_cars_bot/gems/stringio-3.1.8/ext/stringio
+make DESTDIR\= sitearchdir\=./.gem.20251128-58150-wix372 sitelibdir\=./.gem.20251128-58150-wix372 install
+/usr/bin/install -c -m 0755 stringio.bundle ./.gem.20251128-58150-wix372
+
+current directory: /Users/sean/Development/cowboy_cars_bot/gems/stringio-3.1.8/ext/stringio
+make DESTDIR\= sitearchdir\=./.gem.20251128-58150-wix372 sitelibdir\=./.gem.20251128-58150-wix372 clean

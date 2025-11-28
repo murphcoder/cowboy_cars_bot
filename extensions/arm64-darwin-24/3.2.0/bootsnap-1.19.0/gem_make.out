@@ -1,0 +1,23 @@
+current directory: /Users/sean/Development/cowboy_cars_bot/gems/bootsnap-1.19.0/ext/bootsnap
+/Users/sean/.rbenv/versions/3.2.0/bin/ruby -I /Users/sean/.rbenv/versions/3.2.0/lib/ruby/3.2.0 extconf.rb
+checking for fdatasync() in unistd.h... yes
+checking for whether -D_GNU_SOURCE is accepted as CPPFLAGS... yes
+checking for whether -O3 is accepted as CFLAGS... yes
+checking for whether -std=c99 is accepted as CFLAGS... yes
+creating Makefile
+
+current directory: /Users/sean/Development/cowboy_cars_bot/gems/bootsnap-1.19.0/ext/bootsnap
+make DESTDIR\= sitearchdir\=./.gem.20251128-58150-3fz5vg sitelibdir\=./.gem.20251128-58150-3fz5vg clean
+
+current directory: /Users/sean/Development/cowboy_cars_bot/gems/bootsnap-1.19.0/ext/bootsnap
+make DESTDIR\= sitearchdir\=./.gem.20251128-58150-3fz5vg sitelibdir\=./.gem.20251128-58150-3fz5vg
+compiling bootsnap.c
+linking shared-object bootsnap/bootsnap.bundle
+ld: warning: ignoring duplicate libraries: '-lruby.3.2'
+
+current directory: /Users/sean/Development/cowboy_cars_bot/gems/bootsnap-1.19.0/ext/bootsnap
+make DESTDIR\= sitearchdir\=./.gem.20251128-58150-3fz5vg sitelibdir\=./.gem.20251128-58150-3fz5vg install
+/usr/bin/install -c -m 0755 bootsnap.bundle ./.gem.20251128-58150-3fz5vg/bootsnap
+
+current directory: /Users/sean/Development/cowboy_cars_bot/gems/bootsnap-1.19.0/ext/bootsnap
+make DESTDIR\= sitearchdir\=./.gem.20251128-58150-3fz5vg sitelibdir\=./.gem.20251128-58150-3fz5vg clean

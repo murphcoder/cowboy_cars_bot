@@ -1,0 +1,19 @@
+current directory: /Users/sean/Development/cowboy_cars_bot/gems/racc-1.8.1/ext/racc/cparse
+/Users/sean/.rbenv/versions/3.2.0/bin/ruby -I /Users/sean/.rbenv/versions/3.2.0/lib/ruby/3.2.0 extconf.rb
+creating Makefile
+
+current directory: /Users/sean/Development/cowboy_cars_bot/gems/racc-1.8.1/ext/racc/cparse
+make DESTDIR\= sitearchdir\=./.gem.20251128-58150-j49ub7 sitelibdir\=./.gem.20251128-58150-j49ub7 clean
+
+current directory: /Users/sean/Development/cowboy_cars_bot/gems/racc-1.8.1/ext/racc/cparse
+make DESTDIR\= sitearchdir\=./.gem.20251128-58150-j49ub7 sitelibdir\=./.gem.20251128-58150-j49ub7
+compiling cparse.c
+linking shared-object racc/cparse.bundle
+ld: warning: ignoring duplicate libraries: '-lruby.3.2'
+
+current directory: /Users/sean/Development/cowboy_cars_bot/gems/racc-1.8.1/ext/racc/cparse
+make DESTDIR\= sitearchdir\=./.gem.20251128-58150-j49ub7 sitelibdir\=./.gem.20251128-58150-j49ub7 install
+/usr/bin/install -c -m 0755 cparse.bundle ./.gem.20251128-58150-j49ub7/racc
+
+current directory: /Users/sean/Development/cowboy_cars_bot/gems/racc-1.8.1/ext/racc/cparse
+make DESTDIR\= sitearchdir\=./.gem.20251128-58150-j49ub7 sitelibdir\=./.gem.20251128-58150-j49ub7 clean

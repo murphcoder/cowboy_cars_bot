@@ -1,0 +1,25 @@
+current directory: /Users/sean/Development/cowboy_cars_bot/gems/date-3.5.0/ext/date
+/Users/sean/.rbenv/versions/3.2.0/bin/ruby -I /Users/sean/.rbenv/versions/3.2.0/lib/ruby/3.2.0 extconf.rb
+checking for rb_category_warn()... yes
+checking for timezone in time.h with  -Werror... yes
+checking for altzone in time.h with  -Werror... no
+creating Makefile
+
+current directory: /Users/sean/Development/cowboy_cars_bot/gems/date-3.5.0/ext/date
+make DESTDIR\= sitearchdir\=./.gem.20251128-58150-scdgi2 sitelibdir\=./.gem.20251128-58150-scdgi2 clean
+
+current directory: /Users/sean/Development/cowboy_cars_bot/gems/date-3.5.0/ext/date
+make DESTDIR\= sitearchdir\=./.gem.20251128-58150-scdgi2 sitelibdir\=./.gem.20251128-58150-scdgi2
+compiling date_core.c
+compiling date_parse.c
+compiling date_strftime.c
+compiling date_strptime.c
+linking shared-object date_core.bundle
+ld: warning: ignoring duplicate libraries: '-lruby.3.2'
+
+current directory: /Users/sean/Development/cowboy_cars_bot/gems/date-3.5.0/ext/date
+make DESTDIR\= sitearchdir\=./.gem.20251128-58150-scdgi2 sitelibdir\=./.gem.20251128-58150-scdgi2 install
+/usr/bin/install -c -m 0755 date_core.bundle ./.gem.20251128-58150-scdgi2
+
+current directory: /Users/sean/Development/cowboy_cars_bot/gems/date-3.5.0/ext/date
+make DESTDIR\= sitearchdir\=./.gem.20251128-58150-scdgi2 sitelibdir\=./.gem.20251128-58150-scdgi2 clean

@@ -1,0 +1,19 @@
+current directory: /Users/sean/Development/cowboy_cars_bot/gems/websocket-driver-0.8.0/ext/websocket-driver
+/Users/sean/.rbenv/versions/3.2.0/bin/ruby -I /Users/sean/.rbenv/versions/3.2.0/lib/ruby/3.2.0 extconf.rb
+creating Makefile
+
+current directory: /Users/sean/Development/cowboy_cars_bot/gems/websocket-driver-0.8.0/ext/websocket-driver
+make DESTDIR\= sitearchdir\=./.gem.20251128-58150-e6ezhb sitelibdir\=./.gem.20251128-58150-e6ezhb clean
+
+current directory: /Users/sean/Development/cowboy_cars_bot/gems/websocket-driver-0.8.0/ext/websocket-driver
+make DESTDIR\= sitearchdir\=./.gem.20251128-58150-e6ezhb sitelibdir\=./.gem.20251128-58150-e6ezhb
+compiling websocket_mask.c
+linking shared-object websocket_mask.bundle
+ld: warning: ignoring duplicate libraries: '-lruby.3.2'
+
+current directory: /Users/sean/Development/cowboy_cars_bot/gems/websocket-driver-0.8.0/ext/websocket-driver
+make DESTDIR\= sitearchdir\=./.gem.20251128-58150-e6ezhb sitelibdir\=./.gem.20251128-58150-e6ezhb install
+/usr/bin/install -c -m 0755 websocket_mask.bundle ./.gem.20251128-58150-e6ezhb
+
+current directory: /Users/sean/Development/cowboy_cars_bot/gems/websocket-driver-0.8.0/ext/websocket-driver
+make DESTDIR\= sitearchdir\=./.gem.20251128-58150-e6ezhb sitelibdir\=./.gem.20251128-58150-e6ezhb clean
